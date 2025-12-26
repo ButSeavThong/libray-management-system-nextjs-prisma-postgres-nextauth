@@ -1,7 +1,10 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Remove or comment out the experimental.turbo configuration
+  // experimental: {
+  //   turbo: { ... }
+  // },
 };
 
 export default nextConfig;

@@ -49,6 +49,12 @@ const userData: Prisma.UserCreateInput[] = [
     password: 'hashed_user_password',
     role: 'USER',
   },
+  {
+    name: 'ThongFazon',
+    email: 'user@library.com',
+    password: 'hashed_user_password',
+    role: 'USER',
+  },
 ]
 
 export async function main() {
